@@ -12,7 +12,7 @@ Each page/category in the Wiki is formatted as an old-fashioned Links page. Each
 2. A space, a dash, and a space.
 3. Author(s)/Presenter(s)† – including their GitHub handle if known — followed by a comma,
 4. If a presentation, the name of the conference or meetup or other event where the presentation was made, followed by a comma,
-5. Date of presentation (or, if sent directly to video, date of posting) in the format YYYY-MM-DD (ISO 8601 standard for calendar dates).
+5. Date of presentation (or, if sent directly to video, date of posting) in the format YYYY-MM-DD (ISO 8601 standard for calendar dates) – if the exact date is unknown, use YYYY-MM or just YYYY.
 
 † It is entirely appropriate to update the name of a speaker if they currently go by another name.
 
@@ -20,7 +20,14 @@ Finally, add your GitHub handle and the reason why you recommend this video in a
 
 Here is a full example of an entry:
 
-[Design Thinking for Mac Admins](https://docs.macsysadmin.se/2016/video/Day2Session6.mp4) - Emily Kausalik-Whittle [@smashism](https://github.com/smashism), MacSysAdmin Conference, 
+
+***
 
 
-Items should be sorted in reverse chronological order. 
+[Design Thinking for Mac Admins](https://docs.macsysadmin.se/2016/video/Day2Session6.mp4) - Emily Kausalik-Whittle [@smashism](https://github.com/smashism), MacSysAdmin Conference, 2016-10
+- [@jazzace](https://github.com/jazzace): This talk is worth it just for the discussion on Norman doors, but it has so much more. Emily raises awareness about design principles that Admins can think about when they design the experience for the users of the devices they manage.
+
+
+***
+
+Items should be sorted in reverse chronological order whenever possible.
