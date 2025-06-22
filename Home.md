@@ -2,7 +2,7 @@
 The Wiki is meant to be a collection of favourite Mac Admins Videos as recommended by members of the community. You are encouraged to add your own.
 
 ## Structure
-The videos will be sorted into categories, with each category getting a separate page in the Wiki. If you don’t know where a video should go, you can add it to the Other page. You <em>may</em> add a new category page, but we recommend you add to Other page first; when two or three videos on the same topic show up on the Other page, then moving those to a new category page makes the most sense.
+The videos will be sorted into categories, with each category getting a separate page in the Wiki. If you don’t know where a video should go, you can add it to the Uncategorized page. You <em>may</em> add a new category page, but we recommend you add to Uncategorized page first; when two or three videos on the same topic show up on the Uncategorized page, then moving those to a new category page makes the most sense.
 
 Open Source projects often have their own Wiki, so do not duplicate efforts. For example, [AutoPkg](https://github.com/autopkg/autopkg) has a [fairly comprehensive list of videos in its own Wiki](https://github.com/autopkg/autopkg/wiki/More-resources), so a link to that Wiki is probably sufficient. If your favourite Open Source project’s wiki doesn’t have a page for conference talks and other instructional videos, maybe that is a better place to add it.
 
